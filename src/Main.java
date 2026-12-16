@@ -23,18 +23,16 @@ public class Main {
         dish.add(m6);
 
         for (int i = 1; i <= 8; i++) {
+    System.out.println("\n========== TICK " + i + " ==========");
 
-            if (i == 1 || i == 2) {
-                dish.feedAll(15);
+    if (i == 1 || i == 2) {
+        dish.feedAll(15);
+    }
+
+    dish.tick();
+    dish.printReport();
+    dish.removeDead();
 }
-
-            dish.tick();
-
-            System.out.println();
-            dish.printReport();
-
-            dish.removeDead();
-        }
 
         System.out.println();
         System.out.println(dish);
