@@ -33,9 +33,14 @@ java -cp out PetriTests
 
 ## 3. Screenshots
 
-Add screenshots of:
-- Main program output showing the simulation.
-- PetriTests output showing all tests passed.
+### Main Program
+![Main program output](screenshots/main.png)
+
+### PetriTests
+![Test results](screenshots/tests.png)
+
+### UML Class Diagram
+![UML diagram](docs/classes.png)
 
 ## 4. OOP Questions
 
